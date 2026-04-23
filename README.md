@@ -1,2 +1,1 @@
-# CookBook
-Prompts and more
+This repository is where I save all AI prompts I find useful or use on a daily basis.
